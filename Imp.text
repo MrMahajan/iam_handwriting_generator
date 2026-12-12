@@ -1,0 +1,43 @@
+1 Generated dataset structure
+After execution, the program creates:
+IAM_Handwriting_Dataset/
+│
+├── train/
+│   ├── handwriting_00000.png
+│   ├── handwriting_00001.png
+│   └── ...
+│
+├── validation/
+│   ├── handwriting_00700.png
+│   └── ...
+│
+├── test/
+│   ├── handwriting_00850.png
+│   └── ...
+│
+└── annotations.csv
+
+
+2. Dataset configuration
+For 1,000 generated samples:
+Dataset	Images	Percentage
+Training	700	70%
+Validation	150	15%
+Testing	150	15%
+Total	1,000	100%
+
+3. Run the program
+python iam_handwriting_generator.py
+
+
+Important research clarification: This code generates synthetic IAM-style handwriting images using available Windows fonts. It does not reproduce the genuine IAM Handwriting Database, which contains real handwritten samples from writers. For a genuine IAM-based research experiment, use the official IAM Handwriting Database.
+4. Recommended next research development
+For your AI/ML/DL experiments, I recommend extending this generator with:
+- CNN-based handwritten character recognition.
+- CRNN + CTC handwritten text recognition.
+- Writer-independent training and testing.
+- Character Error Rate (CER).
+- Word Error Rate (WER).
+- Accuracy, precision, recall and F1-score.
+- Dataset visualization and experimental graphs.
+My recommendation: Start with 5,000 synthetic images for testing your pipeline, then evaluate the model on genuine IAM samples separately. This will give you a more meaningful research evaluation.
